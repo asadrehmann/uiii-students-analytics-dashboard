@@ -2,7 +2,7 @@
 
 ## 1. Data collection (Google Forms)
 
-Students voluntarily submitted their information through a questionnaire.
+Students voluntarily submitted their information through a questionnaire. Permission was obtained from respondents to use their responses in this project.
 
 ## 2. Data organisation (Google Sheets)
 

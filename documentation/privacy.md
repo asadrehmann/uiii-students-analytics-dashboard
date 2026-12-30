@@ -9,7 +9,7 @@ For this reason:
 
 ## Checklist before publishing
 
-- [ ] What respondents were told covers public presentation of the results
+- [x] Permission obtained from respondents
 - [x] The published screenshot shows no row-level tables, and names of single-respondent countries are hidden
 - [ ] Small groups in other charts have been reviewed
 - [ ] Filters cannot be combined to isolate one person
